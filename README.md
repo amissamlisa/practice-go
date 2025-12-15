@@ -1,0 +1,2 @@
+# practice-go
+CSを体系的に学ぶことができるRecursionというコミュニティでWeb API課題に取り組む前の事前課題です
